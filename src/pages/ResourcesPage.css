@@ -1,0 +1,321 @@
+.resources-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.resources-container {
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 20px;
+  padding: 50px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  margin-top: 20px;
+}
+
+.resources-title {
+  font-size: 3rem;
+  color: #b30000;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.resources-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 14px 28px;
+  background: #f5f5f5;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.tab:hover {
+  background: #fff3e0;
+  border-color: #ff7b00;
+}
+
+.tab.active {
+  background: linear-gradient(135deg, #ff7b00, #ff5500);
+  color: #fff;
+  border-color: #ff7b00;
+}
+
+.tab-content {
+  animation: fadeIn 0.5s ease;
+}
+
+.factsheets-grid,
+.teachers-grid,
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.resource-card,
+.lesson-card,
+.project-card {
+  background: #f9f9f9;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.resource-card:hover,
+.lesson-card:hover,
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.resource-icon {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.resource-title,
+.lesson-title,
+.project-title {
+  font-size: 1.5rem;
+  color: #b30000;
+  margin-bottom: 15px;
+}
+
+.resource-description,
+.project-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.resource-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.meta-badge {
+  background: #ff7b00;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.meta-pages {
+  color: #999;
+  font-size: 0.95rem;
+}
+
+.download-button,
+.view-button {
+  width: 100%;
+  padding: 14px;
+  background: #b30000;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.download-button:hover,
+.view-button:hover {
+  background: #8b0000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(179, 0, 0, 0.3);
+}
+
+.lesson-header,
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.lesson-grade {
+  background: #4caf50;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.lesson-duration {
+  color: #666;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.lesson-topics,
+.project-materials {
+  margin-bottom: 20px;
+}
+
+.lesson-topics strong,
+.project-materials strong {
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.lesson-topics ul,
+.project-materials ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lesson-topics li,
+.project-materials li {
+  padding: 6px 0;
+  padding-left: 20px;
+  position: relative;
+  color: #666;
+}
+
+.lesson-topics li:before,
+.project-materials li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.difficulty {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.difficulty.easy {
+  background: #c8e6c9;
+  color: #2e7d32;
+}
+
+.difficulty.medium {
+  background: #fff9c4;
+  color: #f57f17;
+}
+
+.difficulty.hard {
+  background: #ffcdd2;
+  color: #c62828;
+}
+
+.bibliography-section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.biblio-category {
+  margin-bottom: 40px;
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.biblio-title {
+  font-size: 1.8rem;
+  color: #b30000;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #ff7b00;
+  padding-bottom: 10px;
+}
+
+.biblio-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.biblio-item {
+  padding: 12px 0;
+  color: #333;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.biblio-item:last-child {
+  border-bottom: none;
+}
+
+.biblio-bullet {
+  color: #ff7b00;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .resources-container {
+    padding: 30px 20px;
+  }
+
+  .resources-title {
+    font-size: 2rem;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+
+  .tab {
+    width: 100%;
+  }
+
+  .factsheets-grid,
+  .teachers-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson-header,
+  .project-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
